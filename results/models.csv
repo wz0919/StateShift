@@ -1,0 +1,28 @@
+model,name,generation,released,evaluated_on,clips,resolution,fps,prompt,checkpoint_revision,reference
+kling_4_5_preview,Kling 4.5 Preview,undisclosed,2026-12,all tasks,250,832x464,24.0,instruction,,https://kling.ai/release-note/release-notes/Kling_4_5_Preview
+happywan,HappyWan,undisclosed,2026-12,all tasks,250,854x480,24.0,instruction,,https://www.alibabacloud.com/blog/from-brief-to-final-cut-happywan-is-now-available_603885
+seedance_2_5,Seedance 2.5,undisclosed,2026-07,all tasks,250,858x476,24.0,instruction,,https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
+pan2_29b,PAN2-29B,bidirectional,2026-11,all tasks,248,1248x704,24.0,rewritten,82f54c6cea3e20a9c451b61d7360016e5970503d,https://arxiv.org/abs/2611.38268
+minimax_h3_fl2va,MiniMax H3 FL2VA,bidirectional,2026-07,all tasks,250,1376x768,24.0,instruction,42ed227ee7df40d41602854ae760620d6eb651fe,https://huggingface.co/MiniMaxAI/MiniMax-H3
+gemini_omni_1_2_flash,Gemini Omni 1.2 Flash,undisclosed,2026-11,all tasks,250,1280x720,24.0,instruction,,https://deepmind.google/models/model-cards/gemini-omni-1-2-flash/
+xgen_jing_flash,XGen Jing Flash,bidirectional,2026-09,all tasks,250,960x512,24.0,instruction,8295ee25f1efcddde797ca8a72517ba273bbb477,https://arxiv.org/abs/2610.19726
+minimax_h3_ref2va,MiniMax H3 Ref2VA,bidirectional,2026-07,all tasks,250,1344x768,24.0,instruction,,https://huggingface.co/MiniMaxAI/MiniMax-H3
+cosmos3_super,Cosmos3 Super,bidirectional,2026-05,all tasks,241,848x480,24.0,instruction,032d77283ad0003156ec56467c4902ed0be4443c,https://arxiv.org/abs/2606.02800
+lingbot_video,LingBot-Video,bidirectional,2026-07,all tasks,250,832x480,24.0,rewritten,,https://arxiv.org/abs/2607.07675
+lingbot_world_bid,LingBot-World bid,bidirectional,2026-09,all tasks,250,832x464,16.0,instruction,,https://arxiv.org/abs/2607.07534
+hunyuanvideo_1_5_720p,HunyuanVideo1.5 720p,bidirectional,2025-11,all tasks,250,1280x704,24.0,instruction,dcf088ef4e420dd54bc25930ee810bb6613dfcb5,https://arxiv.org/abs/2511.18870
+ltx_2_5,LTX-2.5,bidirectional,2026-08,all tasks,250,1280x704,24.0,instruction,,https://huggingface.co/Lightricks/LTX-2.5
+cosmos3_nano,Cosmos3 Nano,bidirectional,2026-05,all tasks,241,848x480,24.0,instruction,e59a53c25979a090fa8706c9acc0c254a6e89b92,https://arxiv.org/abs/2606.02800
+hunyuan_nomas,Hunyuan NoMAS,causal,2026-10,all tasks,250,1280x704,24.0,instruction,,https://arxiv.org/abs/2610.36729
+genie_4,Genie 4,causal,2026-10,all tasks,245,1280x720,24.0,instruction,,https://deepmind.google/models/genie/
+worldplay2_fast,WorldPlay2 fast,causal,2026-09,all tasks,250,832x448,16.0,instruction,,https://arxiv.org/abs/2609.35560
+yume_1_5_5b,Yume1.5 5B,causal,2025-12,all tasks,250,1280x704,16.0,instruction,,https://arxiv.org/abs/2512.22096
+helios,Helios,causal,2026-03,all tasks,250,640x320,24.0,instruction,5c50b6bc90eae9bd815d2a50b0c9877e3fd2cf88,https://arxiv.org/abs/2603.04379
+evoke,Evoke,causal,2026-08,all tasks,250,640x384,24.0,instruction,7fa34ecef85754fde6f08996b1ece9d195dcd2f4,https://arxiv.org/abs/2608.13546
+lingbot_world_fast,LingBot-World fast,causal,2026-07,all tasks,250,832x464,16.0,instruction,,https://arxiv.org/abs/2607.07534
+worldplay2_bi,WorldPlay2 bi,bidirectional,2026-09,single-stage tasks,140,832x448,16.0,instruction,,https://arxiv.org/abs/2609.35560
+wan2_2_a14b,Wan2.2 A14B,bidirectional,2025-07,single-stage tasks,140,832x464,16.0,instruction,596658fd9ca6b7b71d5057529bbf319ecbc61d74,https://arxiv.org/abs/2503.20314
+longcat_video,LongCat-Video,bidirectional,2025-10,single-stage tasks,140,832x480,15.0,instruction,03b55529b1d1d4045f5fbe14d65c8c6e8116b278,https://arxiv.org/abs/2510.22200
+opensora_2,Open-Sora 2,bidirectional,2025-03,single-stage tasks,140,336x176,24.0,instruction,5dd4b85059c49be387828d833060d80036cb160d,https://arxiv.org/abs/2503.09642
+cogvideox_1_5_5b,CogVideoX1.5 5B,bidirectional,2024-11,single-stage tasks,140,1360x768,16.0,instruction,46c90528707aebbe69066390b4fe7e7d24c9c2a4,https://arxiv.org/abs/2408.06072
+hunyuanvideo_i2v,HunyuanVideo-I2V,bidirectional,2025-03,single-stage tasks,140,1280x704,24.0,instruction,fb9d287ef02fe6d39f2e23df6dcec1294e6c28d2,https://arxiv.org/abs/2412.03603
